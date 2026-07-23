@@ -30,5 +30,6 @@ to start a project use `git init ` command
 <body>
 <h1>hello</h1>
 </body>
-</html>```
+</html>
+```
 
