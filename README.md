@@ -15,3 +15,7 @@ Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque magni unde maxim
 - screen short
 - code
 - conclusion
+
+### How to Start
+to start project 
+> git init stat
