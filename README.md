@@ -27,9 +27,11 @@ to start a project use `git init ` command
 ### project code 
 ```
 <html>
-<body>
-<h1>hello</h1>
-</body>
+  <body>
+    <h1>hello world</h1>
+    <hr>
+    <hr>
+  </body>
 </html>
 ```
 
