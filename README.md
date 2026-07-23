@@ -20,3 +20,15 @@ Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque magni unde maxim
 to start project 
 > git init stat
 > [Website](https://in.linkedin.com)
+
+### Second cammand
+to start a project use `git init ` command 
+
+### project code 
+```
+<html>
+<body>
+<h1>hello</h1>
+</body>
+</html>```
+
