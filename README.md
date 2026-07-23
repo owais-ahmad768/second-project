@@ -19,4 +19,4 @@ Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque magni unde maxim
 ### How to Start
 to start project 
 > git init stat
-[Website](https://in.linkedin.com)
+- [Website](https://in.linkedin.com)
